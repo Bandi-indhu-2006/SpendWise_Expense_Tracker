@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise - Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-wallet"></i>
+        <h2>SpendWise</h2>
+    </div>
+
+    <button id="themeBtn">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+
+</header>
+
+<section class="hero">
+
+    <div>
+        <h1>Welcome Back 👋</h1>
+        <p>Track your money smarter.</p>
+    </div>
+
+</section>
+
+<section class="summary">
+
+    <div class="card balance">
+        <h3>Balance</h3>
+        <h2 id="balance">₹0</h2>
+    </div>
+
+    <div class="card income">
+        <h3>Budget</h3>
+        <h2 id="budget">₹10000</h2>
+    </div>
+
+    <div class="card expense">
+        <h3>Expenses</h3>
+        <h2 id="expense">₹0</h2>
+    </div>
+
+</section>
+
+<section class="budgetSection">
+
+    <div class="budgetHeader">
+
+        <h2>Monthly Budget</h2>
+
+        <span id="percent">
+            0%
+        </span>
+
+    </div>
+
+    <div class="progress">
+
+        <div id="progressBar"></div>
+
+    </div>
+
+</section>
+
+<section class="mainContainer">
+
+<div class="left">
+
+<h2>Add Expense</h2>
+
+<form id="expenseForm">
+
+<input
+type="text"
+id="title"
+placeholder="Expense Name"
+required>
+
+<input
+type="number"
+id="amount"
+placeholder="Amount"
+required>
+
+<select id="category">
+
+<option>Food</option>
+
+<option>Shopping</option>
+
+<option>Travel</option>
+
+<option>Bills</option>
+
+<option>Health</option>
+
+<option>Education</option>
+
+<option>Entertainment</option>
+
+<option>Others</option>
+
+</select>
+
+<input
+type="date"
+id="date"
+required>
+
+<textarea
+id="note"
+placeholder="Notes"></textarea>
+
+<button>
+
+Add Expense
+
+</button>
+
+</form>
+
+</div>
+
+<div class="right">
+
+<div class="topBar">
+
+<h2>Transactions</h2>
+
+<input
+type="text"
+id="search"
+placeholder="Search">
+
+</div>
+
+<ul id="expenseList">
+
+</ul>
+
+</div>
+
+</section>
+
+<section class="charts">
+
+<div class="chartCard">
+
+<h3>Expenses By Category</h3>
+
+<canvas id="pieChart"></canvas>
+
+</div>
+
+<div class="chartCard">
+
+<h3>Monthly Spending</h3>
+
+<canvas id="barChart"></canvas>
+
+</div>
+
+</section>
+
+<footer>
+
+Made with ❤️ using HTML CSS JavaScript
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
